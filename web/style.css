@@ -1,0 +1,28 @@
+*{box-sizing:border-box;min-width:0}
+:root{color-scheme:dark;--bg:#15181d;--card:#1d2127;--ink:#f1f3f5;--dim:#aab2bc;--grid:#30363e;--idle:#262b32;--c0:#338ced;--c1:#00a888;--c2:#d28e05;--c3:#9887ef;--c4:#7d8691;--bad:#ff6b63}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,"Segoe UI",sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+h1,h2,h3,p{margin:0}h1{font-size:18px}h2{font-size:clamp(25px,3.2vw,36px);line-height:1.12;text-wrap:balance}h3{font-size:16px}
+button,select,input{font:inherit;min-height:44px;padding:8px 14px;border-radius:6px;border:1px solid #66707c;background:var(--card);color:var(--ink);max-width:100%}
+button,select{cursor:pointer;font-weight:500}button[aria-pressed=true],button.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:3px solid #8fc1ff;outline-offset:2px}
+header{background:#0b0d0e;position:sticky;top:0;z-index:3}header>div{max-width:1320px;margin:auto;padding:8px max(16px,3vw);display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center}
+nav{display:flex;gap:4px;flex:1 1 300px;overflow-x:auto}nav button{flex:none;background:none;border-color:transparent}
+#live{font-size:14px;color:var(--dim)}#live.off{color:var(--bad);font-weight:600}
+main{max-width:1320px;margin:auto;padding:26px max(16px,3vw) 48px;display:grid;gap:20px}
+.row{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between}.btn{display:flex;flex-wrap:wrap;gap:6px}
+.dim{color:var(--dim);font-size:14px}.grid{display:grid;gap:12px}
+.kpi{display:grid;grid-template-columns:repeat(5,1fr);border-block:1px solid var(--grid)}.kpi div{padding:12px 14px 12px 0;font-size:14px;color:var(--dim)}.kpi b{display:block;font-size:27px;line-height:1.15;color:var(--ink)}
+.card{background:var(--card);border-radius:8px;padding:18px;display:grid;gap:10px}
+.stop{border:1px solid var(--bad);border-radius:8px;padding:14px 16px;display:grid;gap:8px}.stop b.r{color:var(--bad)}.stop p{overflow-wrap:anywhere}
+.ready{display:flex;flex-wrap:wrap;gap:8px 28px}.ready b{font-size:18px}
+svg{display:block;width:100%;overflow:visible}svg text{fill:var(--dim);font-size:13px;font-variant-numeric:tabular-nums}svg text.i{fill:var(--ink);font-weight:500}svg text.e{fill:var(--bad);font-weight:600}svg [data-v]{cursor:pointer}
+.leg{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;color:var(--dim)}.leg i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:7px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:8px 14px 8px 0;border-bottom:1px solid var(--grid);white-space:nowrap;font-variant-numeric:tabular-nums}td.t{white-space:normal;min-width:200px}td button{min-height:36px;padding:4px 12px}.r{color:var(--bad);font-weight:600}
+.hm{display:grid;gap:2px;grid-template-columns:72px repeat(24,minmax(0,1fr)) 48px;align-items:center}.hm i{height:36px;border-radius:3px}.hm span{color:var(--dim);font-size:13px;white-space:nowrap}
+#tip{position:fixed;z-index:5;pointer-events:none;background:#0b0d0e;border:1px solid #56666a;border-radius:6px;padding:8px 11px;font-size:14px;max-width:280px;display:none;white-space:pre-line}
+dialog{border:1px solid var(--grid);border-radius:8px;width:min(860px,calc(100vw - 24px));max-height:88vh;padding:20px;background:var(--card);color:var(--ink)}dialog[open]{display:grid;gap:12px}dialog::backdrop{background:#000a}
+.log{background:#0b0d0e;font:14px/1.55 ui-monospace,Consolas,monospace;padding:14px;overflow:auto;border-radius:6px;max-height:50vh}.log div{white-space:pre-wrap;overflow-wrap:anywhere}.log .bad{background:#a8170f;color:#fff;padding:0 4px}
+code.key{display:block;background:#0b0d0e;padding:12px;border-radius:6px;overflow-wrap:anywhere}
+form{display:grid;gap:12px;max-width:380px}label{display:grid;gap:4px;font-size:14px}
+@media(max-width:760px){.kpi{grid-template-columns:repeat(2,1fr)}.card{padding:14px 10px}.hm{grid-template-columns:34px repeat(24,minmax(0,1fr)) 34px;gap:1px}.hm i{height:30px;border-radius:1px}}
