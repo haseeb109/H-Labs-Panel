@@ -9,9 +9,9 @@ Sab PCs par chalne wale H-Labs ka ek panel: live haal, phansi hui videos ki waja
 ## Lagane ka tareeqa
 
 1. Supabase par naya project banayein. SQL Editor mein `supabase/schema.sql` poora paste karke chalayein.
-2. Authentication mein apna user (email, password) banayein, aur naye signups band kar dein.
+2. Authentication mein apna user (email, password) banayein, aur "Allow new users to sign up" band kar dein.
 3. SQL Editor mein apne aap ko panel ki ijazat dein: `insert into panel_admins select id from auth.users where email = 'APNI EMAIL';`
-4. `web/config.js` mein Project URL aur **public** (publishable/anon) key likhein. Secret ya service_role key kabhi nahi.
+4. Supabase ke **Connect** button se Project URL aur **publishable** key (`sb_publishable_...`) le kar `web/config.js` mein likhein. Secret ya service_role key kabhi nahi.
 5. Cloudflare Pages ko is repo se jorein. Build command khali, output folder `web`.
 6. Panel mein PCs screen par har PC add karein. Key ek dafa dikhti hai, woh usi PC par lagti hai.
 
